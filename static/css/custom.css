@@ -101,6 +101,12 @@ dialog.lt-dialog::backdrop {
 }
 
 /* Accessible tabs (modern-web-guidance: tabs) */
+.auth-dot-canvas {
+  background-color: #f1f5f9;
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
 .lt-tablist {
   display: flex;
   overflow-x: auto;
